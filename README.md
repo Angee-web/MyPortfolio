@@ -83,7 +83,7 @@ The site uses no product screenshots. Diagrams are drawn in HTML and CSS ([src/c
 
 ## Experience dates
 
-[src/content/experience.ts](src/content/experience.ts) has the Moniepoint period as `May 2025 – Nov 2026`. Adjust the end date to match your actual employment.
+[src/content/experience.ts](src/content/experience.ts) lists the Moniepoint period as `May 2025 – Nov 2026`.
 
 ## Deploying to Vercel
 
